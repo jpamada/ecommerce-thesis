@@ -1,0 +1,107 @@
+@import url(root.css);
+
+/* -----------------------------------------------------------------------------
+
+# Default Page Layout
+
+----------------------------------------------------------------------------- */
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html{
+  height: 100%;
+}
+body{
+  height: max-content;
+  overflow-x: hidden;
+}
+
+body{
+  height: inherit;
+}
+
+/* -----------------------------------------------------------------------------
+
+# Inline Styles
+
+----------------------------------------------------------------------------- */
+
+.capitalize{
+  text-transform: capitalize;
+}
+
+/* -----------------------------------------------------------------------------
+
+# Mini Banner Style
+
+----------------------------------------------------------------------------- */
+
+.mini-banner{
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 70vh !important;
+    z-index: 1;
+  }
+  
+  .banner-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+    position: relative;
+    background: url("../img/mini-banner.jpg") no-repeat center;
+    background-size: cover;
+    isolation: isolate;
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+  }
+  
+  .banner-img::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--opacity-dark);
+  }
+  
+  .content{
+    text-align: center;
+  }
+  
+  .content h1{
+    font-size: 50px;
+    font-weight: 900;
+    color: var(--primary-light);
+  }
+  
+  .content p{
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 7px;
+    color: var(--primary-color);
+  }
+  
+  /* -----------------------------------------------------------------------------
+
+# Content Section Style
+
+----------------------------------------------------------------------------- */
+
+.content-section{
+  height: 100%;
+  width: 100vw !important;
+  display: block;
+  position: absolute;
+  top: 0;
+  margin-top: 70vh;
+  z-index: 1;
+}

@@ -1,0 +1,246 @@
+
+.content-box{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.product-flex{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 120px 80px 0 62px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.product-container{
+    text-align: center;
+    height: 470px;
+    max-width: 280px;
+    min-width: 280px;
+    padding: 10px 12px;
+    margin: 15px 0;
+    border: solid 1px var(--sub-header-color);
+    border-radius: 12px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    transition: 0.6s ease !important;
+    position: relative;
+}
+
+.spacing{
+    width: 100%;
+    padding: 80px;
+}
+
+.product-container img{
+    height: 250px;
+    width: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.product-container .align{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    position: absolute;
+    bottom: 10px;
+}
+
+.product-name{
+    text-wrap: break-word;
+    text-align: start;
+    line-height: 16px;
+    width: 80%;
+}
+
+.about-product{
+    display: flex;
+    flex-direction: column;
+    padding-top: 16px ;
+}
+
+.product-icon{
+    padding-top: 5px;
+    font-size: 1.4rem;
+
+    position: absolute;
+    bottom: 10px;
+    right: 12px;
+}
+
+.ContainerBar{
+    
+    width: auto; /* Adjust width as needed or set to auto to fit content */
+    padding: 10px 20px; /* Padding around the content for better visual spacing */
+    margin: 20px; /* Margin around the container for aesthetic spacing from page edges */
+
+    /* Color and appearance */
+    background-color: black; /* Background color of the search bar container */
+    color: orange; /* Text color, which affects placeholder text and any other text */
+    border-radius: 5px; /* Rounded corners for a smoother look */
+
+    /* Layout and positioning */
+    display: block; /* Use block to fill the width of the container, or inline-block for content width */
+    position: relative; /* Relative positioning for potential absolute positioning of child elements */
+    left: 0; /* Aligns the container to the left side */
+    
+}
+
+
+
+.searchBar input::placeholder {
+    color: orange; /* Makes placeholder text orange */
+}
+
+.searchBar input {
+    background-color: #2e2b2b; /* Ensures the input background matches the container */
+    border: none; /* Optional: Removes the border for a seamless appearance */
+    color: orange; /* Ensures the text typed into the input is orange */
+}
+
+.category-btn {
+    background-color: orange;  /* Orange background for each button */
+    color: black;  /* Text color for contrast */
+    border: none;  /* No border for a smoother appearance */
+    padding: 8px 16px;  /* Padding around the text for better readability */
+    margin: 5px;  /* Space between buttons */
+    cursor: pointer;  /* Cursor indicates the button can be clicked */
+    font-weight: bold;  /* Makes the text bold */
+    transition: background-color 0.3s, color 0.3s;  /* Smooth transition for hover effects */
+}
+
+.category-btn:hover {
+    background-color: #ffcc00;  /* Lighter orange on hover for visual feedback */
+    color: white;  /* Changes text color on hover for better visibility */
+}
+
+
+/* -----------------------------------------------------------------------------
+
+# Font Style
+
+----------------------------------------------------------------------------- */
+
+.about-product h6{
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+}
+
+.category{
+    color: var(--sub-header-color);
+    font-size: .9rem;
+    text-transform: lowercase;
+}
+
+.about-product .price{
+    font-size: 1.6rem;
+    color: var(--primary-color);
+}
+
+.product-icon .infoModal, .product-icon .cartbtn{
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.product-icon button i:hover{
+    color: var(--primary-color);
+}
+
+/* -----------------------------------------------------------------------------
+
+# Modal
+
+----------------------------------------------------------------------------- */
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.modal-backdrop {
+    display: none;
+    z-index: 9999 !important;
+}
+
+.modal-content {
+    margin: 100px 0;
+    z-index: 9999 !important;
+}
+
+.m-content-size{
+    height: 350px;
+}
+
+.pmodal-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    height: 100%;
+    width: 100%;
+}
+
+.pmodal-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between  ;
+    align-items: start;
+    
+    padding: 20px 0 20px 12px;
+    height: 100%;
+    width: 100%;
+}
+
+.pmodal-name{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    text-align: start;
+    text-wrap: wrap;
+}
+
+#pname{
+    text-transform: capitalize;
+    font-size: 1.2rem;
+}
+#pcategory{
+    color: var(--sub-header-color);
+}
+#pprice{
+    font-size: 1.4rem;
+    padding: 5px 0;
+}
+#pdesc{
+    font-size: 14px;
+    text-align: justify;
+}
+
+.atcbtn{
+    background: var(--primary-color) !important;
+    border: none !important;
+    padding: 4px !important;
+}
+
+.atcbtn:hover{
+    background: var(--secondary-color) !important;
+}
+
+.btn-close{
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: scale(-.6);
+    margin: 4px 0 0 4px;
+}

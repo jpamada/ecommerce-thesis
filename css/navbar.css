@@ -1,0 +1,91 @@
+@import url(root.css);
+@import url(responsive.css);
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    bottom: 0;
+    width: 100%;
+    padding: 40px 100px;
+    z-index: 3;
+    transition: 0.6s;
+}
+nav.sticky{
+    padding: 10px 100px;
+    background: var(--primary-dark);
+    z-index: 2;
+}
+nav .logo{
+    position: relative;
+    font-weight: 700;
+    color: var(--primary-light);
+    text-decoration: none;
+    font-size: 2em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.6s;
+}
+
+nav .cart{
+    color: var(--primary-light);
+    transition: 0.6s;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+
+    padding: 0;
+    padding-right: 100px;
+    margin: 0;
+}
+
+nav ul li{
+    position: relative;
+    list-style: none;
+}
+
+nav ul li a{
+    position: relative;
+    margin: 0 15px;
+    text-decoration: none;
+    color: var(--primary-light);
+    letter-spacing: 2px;
+    font-weight: 600;
+    transition: 0.6s !important;
+}
+
+nav.sticky .logo{
+    color: var(--primary-color);
+}
+nav.sticky ul li a{
+    color: var(--primary-light);
+}
+nav.sticky .cart{
+    color: var(--primary-light);
+}
+
+nav .cart:hover{
+    color: var(--primary-color);
+}
+
+nav.sticky .logo:hover, nav ul li a:hover, nav.sticky .cart:hover{
+    color: var(--primary-color);
+}
+
+nav ul li a.sticky:hover{
+    color: var(--primary-color);
+}
+
+.active{
+    color: var(--primary-color);
+}
+
+nav.sticky ul li a.active{
+    color: var(--primary-color);
+}
